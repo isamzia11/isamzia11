@@ -123,10 +123,6 @@ print(me.say_hi())
   <img src="https://streak-stats.demolab.com?user=isamzia11&hide_border=true&background=0d1117&ring=8957e5&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=isamzia11&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&area_color=1f6feb&hide_border=true" alt="Contribution graph"/>
-</p>
-
 <!-- ═══════════════════════════  SNAKE  ═══════════════════════════ -->
 ## 🐍 Contribution Snake
 
@@ -140,7 +136,7 @@ print(me.say_hi())
 
 <!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8957E5&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%E2%AD%90+Star+a+repo+if+you+like+it" alt="Thanks"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8957E5&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%E2%AD%90+Star+a+repo+if+you+like+it" alt="Thanks"/>
 </p>
 
 <p align="center">
